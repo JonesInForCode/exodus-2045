@@ -17,6 +17,7 @@ export default class RadioView extends Phaser.Scene {
     this.logContainer = null;
     this.optionsContainer = null;
     this.caravanSelectorContainer = null;
+    this.frameCount = 0;
   }
 
   create() {

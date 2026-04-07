@@ -121,7 +121,6 @@ export default class CoordinatorTerminal extends Phaser.Scene {
 
     // Register for time updates
     this.timeController.registerCallback((gameTime, timeSpeed, isPaused) => {
-      this.updateTimeDisplay(gameTime);
       this.updateCaravanDisplay();
     });
 
@@ -169,14 +168,7 @@ export default class CoordinatorTerminal extends Phaser.Scene {
       }
     );
 
-    // System status indicator
-    this.systemStatus = this.add
-      .text(width - 20, terminalStartY + 20, "🟢 ALL SYSTEMS OPERATIONAL", {
-        fontFamily: "Courier New",
-        fontSize: "12px",
-        color: "#10b981",
-      })
-      .setOrigin(1, 0);
+    // System status indicator has been removed to avoid overlapping with GameUI's time and status displays.
 
     // Store header height for layout calculations (tabs now at 105px)
     // Store header height for layout calculations (tabs + terminal header)
